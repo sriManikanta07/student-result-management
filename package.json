@@ -1,0 +1,29 @@
+{
+  "name": "se-01",
+  "version": "1.0.0",
+  "description": "A full-stack web application built with the MERN stack to efficiently handle, process, and display students' academic results with secure role-based access.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "autoprefixer": "^10.4.21",
+    "axios": "^1.12.2",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.1",
+    "postcss": "^8.5.6",
+    "react-router-dom": "^7.9.4",
+    "recharts": "^3.2.1",
+    "tailwindcss": "^4.1.14"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
